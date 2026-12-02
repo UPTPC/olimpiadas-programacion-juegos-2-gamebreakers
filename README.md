@@ -9,10 +9,10 @@ GameBreakers
 - Fabianna Antonella Vargas Bonsignori (@notfafa)
 - Cristhofer Rafael Flores Ojeda (@Cristnt)
 - Ariana Daniela Sumoza Gonzales (@ariana3275)
-- Neillymar Luisanny Rangel Medina (@rangelneillymar-cel)
+- Neillymar Luisanny Rangel Medina (@Rangel12-4)
 - Albani Karolina López Oliveros (@alba1250)
 - Yalenin D’Jesús Romero González (@yaleeeR)
-- Luisdaris Campos Sabariego (@luisdaryscampos)
+- Luisdaris Campos Sabariego (@Luisda1945)
 
 # Descripción del Proyecto
 Es un juego arcade de carreras vertiginosas donde un jugador huye al volante mientras lo persiguen de cerca,  y ademas tiene que abrirse paso entre el tráfico, peatones y obstáculos. La misión es sobrevivir, sin estrellarse ni atropellar a nadie y llegar a la zona segura antes de que el tiempo se acabe o te atrapen.
