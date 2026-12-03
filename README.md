@@ -9,9 +9,6 @@ GameBreakers
 - Fabianna Antonella Vargas Bonsignori (@notfafa) [Programador Frontend]
 - Cristhofer Rafael Flores Ojeda (@cristhoferojeda2008-source) [Verificador / QA (Pruebas)]
 - Ariana Daniela Sumoza Gonzales (@ariana3275) [Base de Datos / DevOps]
-- Yalenin D’Jesús Romero González (@yaleeeR) [Seguridad / Auditor]
-- Albani Karolina López Oliveros (@alba1250) [Remaster / Refactorizador]
-- Neillymar Luisanny Rangel Medina (@Rangel12-4) [Documentador / Presentación]
 - Luisdaris Campos Sabariego (@Luisda1945) [Diseñador UI/UX]
 
 # Descripción del Proyecto
