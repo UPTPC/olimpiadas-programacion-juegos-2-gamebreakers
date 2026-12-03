@@ -5,14 +5,14 @@ Tailgating
 GameBreakers
 
 # Integrantes
-- Raquel Sarahy Santana Ramírez (@rsarahsr2102)
-- Fabianna Antonella Vargas Bonsignori (@notfafa)
-- Cristhofer Rafael Flores Ojeda (@Cristnt)
-- Ariana Daniela Sumoza Gonzales (@ariana3275)
-- Neillymar Luisanny Rangel Medina (@Rangel12-4)
-- Albani Karolina López Oliveros (@alba1250)
-- Yalenin D’Jesús Romero González (@yaleeeR)
-- Luisdaris Campos Sabariego (@Luisda1945)
+- Raquel Sarahy Santana Ramírez (@rsarahsr2102) (Capitán) [Capitán / Líder Técnico]
+- Fabianna Antonella Vargas Bonsignori (@notfafa) [Programador Frontend]
+- Cristhofer Rafael Flores Ojeda (@Cristnt) [Verificador / QA (Pruebas)]
+- Ariana Daniela Sumoza Gonzales (@ariana3275) [Base de Datos / DevOps]
+- Luisdaris Campos Sabariego (@Luisda1945) [Diseñador UI/UX]
+- Neillymar Luisanny Rangel Medina (@Rangel12-4) [Documentador / Presentación]
+- Yalenin D’Jesús Romero González (@yaleeeR) [Seguridad / Auditor]
+- Albani Karolina López Oliveros (@alba1250) [Remaster / Refactorizador]
 
 # Descripción del Proyecto
 Es un juego arcade de carreras vertiginosas donde un jugador huye al volante mientras lo persiguen de cerca,  y ademas tiene que abrirse paso entre el tráfico, peatones y obstáculos. La misión es sobrevivir, sin estrellarse ni atropellar a nadie y llegar a la zona segura antes de que el tiempo se acabe o te atrapen.
