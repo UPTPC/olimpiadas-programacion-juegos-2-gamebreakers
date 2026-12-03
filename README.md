@@ -9,7 +9,7 @@ GameBreakers
 - Fabianna Antonella Vargas Bonsignori (@notfafa) [Programador Frontend]
 - Cristhofer Rafael Flores Ojeda (@cristhoferojeda2008-source) [Verificador / QA (Pruebas)]
 - Ariana Daniela Sumoza Gonzales (@ariana3275) [Base de Datos / DevOps]
-- Luisdaris Campos Sabariego (@Luisda1945) [Diseñador UI/UX]
+- Luisdaris Campos Sabariego (@luisda1945) [Diseñador UI/UX]
 
 # Descripción del Proyecto
 Es un juego arcade de carreras vertiginosas donde un jugador huye al volante mientras lo persiguen de cerca,  y ademas tiene que abrirse paso entre el tráfico, peatones y obstáculos. La misión es sobrevivir, sin estrellarse ni atropellar a nadie y llegar a la zona segura antes de que el tiempo se acabe o te atrapen.
