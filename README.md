@@ -12,7 +12,7 @@ GameBreakers
 - Albani (@alba1250) [Programador Full-Stack]
 - Luisdaris Campos Sabariego (@Luisda1945) [Diseñador UI/UX]
 - Yalenin D’Jesús Romero González (@yaleeeR) [Seguridad / Auditor]
-- Neillymar Luisanny Rangel Medina (@neillymarrangel5-code) [Documentador / Presentación]
+- Neillymar Luisanny Rangel Medina (@neillymarrangel5) [Documentador / Presentación]
 
 # Descripción del Proyecto
 Es un juego arcade de carreras vertiginosas donde un jugador huye al volante mientras lo persiguen de cerca,  y ademas tiene que abrirse paso entre el tráfico, peatones y obstáculos. La misión es sobrevivir, sin estrellarse ni atropellar a nadie y llegar a la zona segura antes de que el tiempo se acabe o te atrapen.
