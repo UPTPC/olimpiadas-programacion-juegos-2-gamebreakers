@@ -24,7 +24,20 @@ Es un juego arcade de carreras vertiginosas donde un jugador huye al volante mie
 - **URL de despliegue en vivo:** *(Colocar aquí el enlace del despliegue cuando esté disponible)*
 
 # Tecnologia Utilizada
-- *(Indicar lenguajes, frameworks, bases de datos y herramientas utilizadas por el equipo)*
+- HTML5
+- CSS3
+- JavaScript
+- Canvas API
+- HTML5 Video y Audio
+
+# Ejecucion Local
+Desde la raiz del proyecto, inicia un servidor web local:
+
+```bash
+python -m http.server 5500
+```
+
+Luego abre `http://localhost:5500/` en el navegador.
 
 ---
 

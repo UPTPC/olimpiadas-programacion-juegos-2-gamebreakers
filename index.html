@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailgating - GameBreakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="juego">
+
+    <!-- Capa de Intro -->
+    <div id="pantalla-intro">
+      <button type="button" id="btn-iniciar">▶ ARRANCAR MOTOR (ENTER)</button>
+
+      <video
+        id="video-intro"
+        src="TAILGATING INTRO.mp4"
+        playsinline
+        preload="auto">
+      </video>
+    </div>
+
+    <!-- Barra Superior -->
+    <header class="barra-superior">
+      <div class="medidor-sup">
+        <div>TIEMPO ⏱️ <span id="tiempo">60s</span></div>
+        <div class="barra-fondo">
+          <div id="barra-tiempo"></div>
+        </div>
+      </div>
+
+      <div class="caja-puntos">
+        PUNTOS<br><span id="puntos">0000</span>
+      </div>
+
+      <div class="medidor-sup">
+        <div>EXP ⭐ <span id="exp">0</span></div>
+        <div class="barra-fondo">
+          <div id="barra-exp"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Pantalla principal -->
+    <main>
+      <canvas id="pantalla">
+        Tu navegador no soporta canvas.
+      </canvas>
+    </main>
+
+    <!-- Barra Inferior -->
+    <footer class="barra-inferior">
+      <div class="velocidad">
+        <span id="kmh">0</span> <small>KM/H</small>
+      </div>
+
+      <div class="medidor">
+        <div>NITRO 🍾 <span id="botellas">0/3</span></div>
+        <div class="barra-fondo">
+          <div id="barra-nitro"></div>
+        </div>
+      </div>
+
+      <div class="medidor">
+        <div>PERSECUCIÓN 🏎️</div>
+        <div class="barra-fondo">
+          <div id="barra-peligro"></div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
